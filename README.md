@@ -6,6 +6,8 @@ A Claude Code skill: a working method for building real software with AI agents 
 - Cheaper **executor** agents write code against tests written first, one brief each, in their own worktree.
 - Fresh **checker** agents review each brief before code (elephant / goldfish) and each data-safety diff before merge.
 - The owner gets short, honest, plain-language pages: what was proven, what was not checked, and the decisions that are his.
+- Every known gap gets a task the day it is found, and a program counts the gaps without one. We learned this the hard way: gaps
+  parked under "later" piled up under new code.
 
 Distilled from several weeks of building a large business application this way. Every rule in it exists because its absence once
 cost time or money.
